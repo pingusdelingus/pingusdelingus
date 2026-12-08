@@ -1,5 +1,5 @@
 ``` bash
-Last login: Tue, 08 Dec 2026 at 05:47:20 EST from 10.1.33.7
+Last login: Tue, 08 Dec 2026 at 17:10:00 EST from 10.1.33.7
 
 echo "hello world, im $(whoami)." 
 hello world, im esteban.
